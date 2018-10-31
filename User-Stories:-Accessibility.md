@@ -1,6 +1,6 @@
 Story 1: As a user, I want to be able to use my accessibility software so that I can navigate the website without a mouse.
 
-Estimated Size: med, md(KS), md(ks), lg(VN), lg (DF)
+Estimated Size: med, 
 
 Acceptance Criteria:
 
@@ -9,7 +9,7 @@ Acceptance Criteria:
 * Site will utilize :focus so that the user knows where they are on the page at any time.
 * Story 2: As a user, I want to be able to use search so that I may locate what I am looking for easier.
 
-Estimated Size: lg, md(KS), md(ks), md(VN), lg (DF)
+Estimated Size: lg, 
 
 Acceptance Criteria:
 
@@ -17,7 +17,7 @@ Acceptance Criteria:
 * Search will provide results that are the closest to the users search terms first, then results that are related.
 * Story 3: As a user, I want to be able to adjust the size of font on my screen so that I may read it easier.
 
-Estimated Size: lg, md(KS),md(ks), md(VN), md (DF)
+Estimated Size: lg, 
 
 Acceptance Criteria:
 
@@ -25,7 +25,7 @@ Acceptance Criteria:
 * Text will automatically adjust to present in the best format to the user.
 * Story 4: As a visually-impaired user who cannot see colors, I want to be able to locate all links so that I am able to navigate the site effectively.
 
-Estimated Size: med, lg(KS), md(ks), lg(VN), md (DF)
+Estimated Size: med, 
 
 Acceptance Criteria: In order to meet the WCAG2.0 AA rating we shall use the following color guidelines:
 
